@@ -14,3 +14,5 @@ Down: X
 Claw:
 Open: A
 Close: B
+
+tapeMotor is operated by the 3rd axis on the aux controller, don't know which one that is
