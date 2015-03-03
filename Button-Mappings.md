@@ -2,11 +2,11 @@ Welcome to the TheClaw wiki!
 
 
 **Buttons**<br>
+_All operate by having the button held down_<br>
 
-_All operate by having the button held down_
-Deck:
-Forward: Right Bumper (RB)
-Backward: Left Bumper (LB)
+Deck:<br>
+Forward: Right Bumper (RB) <br>
+Backward: Left Bumper (LB) <br>
 
 Lift:
 Up: Y
