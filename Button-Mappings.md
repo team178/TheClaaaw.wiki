@@ -1,7 +1,8 @@
 Welcome to the TheClaw wiki!
 
 
-**Buttons**
+**Buttons**<br>
+
 _All operate by having the button held down_
 Deck:
 Forward: Right Bumper (RB)
