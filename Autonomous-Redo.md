@@ -14,7 +14,7 @@ USBCamera<br>
 TapeShooter<br>
 
 #Plan of Attack<br>
-##Picking up the Can and Moving it to the Autonomous Zone<br>
+###Picking up the Can and Moving it to the Autonomous Zone<br>
 **Start: robot facing can, grippers nearly touching it**<br>
 **End: Facing yellow tote, lined up perpendicular to it**<br>
 
@@ -30,7 +30,7 @@ Step 3 can be queued if Step 2 has completed, <br>
 Step 4 can be queued if Step 3 has gone on for a certain amount of time, <br>
 Step 5 can be queued if Step 4 has gone on for a certain amount of time. <br>
 
-##Picking up the Tote and Moving it to the Autonomous Zone<br>
+###Picking up the Tote and Moving it to the Autonomous Zone<br>
 **Start: robot facing Tote, far away and need to move in. Lift is still up**<br>
 **End: Robot in the auto zone, with tote and Can there too**<br>
 
