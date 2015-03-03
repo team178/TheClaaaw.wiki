@@ -15,8 +15,9 @@ TapeShooter<br>
 
 #Plan of Attack<br>
 ##Picking up the Can and Moving it to the Autonomous Zone<br>
-**Start: robot facing can, grippers nearly touching it**
-**End: Facing yellow tote, lined up perpendicular to it**
+**Start: robot facing can, grippers nearly touching it**<br>
+**End: Facing yellow tote, lined up perpendicular to it**<br>
+
 1 close gripper, stop when gripper LS touch [Claw]<br>
 2 move lift upwards [Lift]<br>
 3 move backwards (towards autozone)[DriveTrain]<br>
