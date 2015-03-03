@@ -1,7 +1,17 @@
-Welcome to the TheClaw wiki!
+Welcome to the TheClaw wiki! <br>
 
+**Driver Controls** <br>
+X and Y on the Joystick controls X and Y of mechnum drive <br>
+Slider is the speed control <br>
 
-**Buttons**<br>
+Strafing:<br>
+Left: 11 <br>
+Right: 12 <br>
+
+Snap to axis (_when going more in the x/y axis, only have movement in said axis_):<br>
+Trigger <br>
+
+**Aux Controls**<br>
 _All operate by having the button held down_<br>
 
 Deck:<br>
