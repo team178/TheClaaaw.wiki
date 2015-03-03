@@ -8,12 +8,12 @@ Deck:<br>
 Forward: Right Bumper (RB) <br>
 Backward: Left Bumper (LB) <br>
 
-Lift:
-Up: Y
-Down: X
+Lift:<br>
+Up: Y <br>
+Down: X <br>
 
-Claw:
-Open: A
-Close: B
+Claw: <br>
+Open: A <br>
+Close: B <br>
 
 tapeMotor is operated by the 3rd axis on the aux controller, don't know which one that is
