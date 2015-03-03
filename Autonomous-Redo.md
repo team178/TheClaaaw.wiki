@@ -1,6 +1,6 @@
 _Under the conditions of an autonomous of moving the can then the tote_ <br>
 
-#Pieces Involved#<br>
+#Pieces Involved<br>
 Ultrasonics<br>
 Claw<br>
 Lift<br>
@@ -8,13 +8,13 @@ Axis Camera (through network tables)<br>
 DriveTrain (and subclass Gyro (just assume we're always correcting for Gyro)) <br>
 
 
-#Pieces not Involved#<br>
+#Pieces not Involved<br>
 Deck<br>
 USBCamera<br>
 TapeShooter<br>
 
-#Plan of Attack#<br>
-##Picking up the Can and Moving it to the Autonomous Zone##<br>
+#Plan of Attack<br>
+##Picking up the Can and Moving it to the Autonomous Zone<br>
 **Start: robot facing can, grippers nearly touching it**
 **End: Facing yellow tote, lined up perpendicular to it**
 1 close gripper, stop when gripper LS touch [Claw]<br>
